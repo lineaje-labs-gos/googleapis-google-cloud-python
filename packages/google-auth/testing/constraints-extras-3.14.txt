@@ -9,4 +9,4 @@ pyu2f==0.1.5
 rsa==3.1.4
 aiohttp==3.9.0
 requests==2.20.0
-urllib3==1.21.1
+
