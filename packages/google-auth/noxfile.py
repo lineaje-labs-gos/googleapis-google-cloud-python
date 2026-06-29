@@ -171,15 +171,22 @@ def unit(session, install_deprecated_extras):
             f"Extended tests only run on boundary Python versions ({min_py}, {max_py}) to reduce CI load."
         )
 
-    constraints_path = str(
-        CURRENT_DIRECTORY / "testing" / f"constraints-{session.python}.txt"
-    )
-    extras_str = "testing"
+    extras_str = "testing,pyopenssl,enterprise_cert"
     if install_deprecated_extras:
         # rsa and oauth2client were both archived and support dropped,
         # but we still  test old code paths
         session.install("oauth2client")
         extras_str += ",rsa"
+
+    # Use the dedicated extras constraints file if it exists
+    extras_constraints = CURRENT_DIRECTORY / "testing" / f"constraints-extras-{session.python}.txt"
+    if extras_constraints.exists():
+        constraints_path = str(extras_constraints)
+    else:
+        constraints_path = str(
+            CURRENT_DIRECTORY / "testing" / f"constraints-{session.python}.txt"
+        )
+
     session.install("-e", f".[{extras_str}]", "-c", constraints_path)
     session.run(
         "pytest",
