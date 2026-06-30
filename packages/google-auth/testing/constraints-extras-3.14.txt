@@ -2,11 +2,10 @@
 # are correct in setup.py for all dependencies and optional extras on Python 3.14
 pyasn1-modules==0.2.1
 setuptools==40.3.0
-cryptography==38.0.3
+cryptography==41.0.5
 pyjwt==2.0
-pyopenssl==20.0.0
+pyopenssl==23.2.0
 pyu2f==0.1.5
 rsa==3.1.4
 aiohttp==3.9.0
 requests==2.25.0
-
