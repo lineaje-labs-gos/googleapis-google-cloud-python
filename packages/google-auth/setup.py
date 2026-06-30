@@ -28,8 +28,8 @@ DEPENDENCIES = (
 )
 
 requests_extra_require = [
-    "requests >= 2.20.0, < 3.0.0; python_version < '3.11'",
-    "requests >= 2.25.0, < 3.0.0; python_version >= '3.11'",
+    "requests >= 2.20.0, < 3.0.0; python_version < '3.14'",
+    "requests >= 2.25.0, < 3.0.0; python_version >= '3.14'",
 ]
 
 aiohttp_extra_require = [
@@ -43,9 +43,15 @@ pyjwt_extra_require = ["pyjwt>=2.0"]
 reauth_extra_require = ["pyu2f>=0.1.5"]
 
 # TODO(https://github.com/googleapis/google-auth-library-python/issues/1738): Add bounds for pyopenssl dependency.
-enterprise_cert_extra_require = ["pyopenssl>=23.2.0"]
+enterprise_cert_extra_require = [
+    "pyopenssl>=23.2.0",
+    "urllib3>=1.26.0",
+]
 
-pyopenssl_extra_require = ["pyopenssl>=23.2.0"]
+pyopenssl_extra_require = [
+    "pyopenssl>=23.2.0",
+    "urllib3>=1.26.0",
+]
 
 # TODO(https://github.com/googleapis/google-auth-library-python/issues/1739): Add bounds for urllib3 and packaging dependencies.
 urllib3_extra_require = ["urllib3", "packaging"]
