@@ -50,10 +50,7 @@ pyopenssl_extra_require = ["pyopenssl>=23.2.0"]
 # TODO(https://github.com/googleapis/google-auth-library-python/issues/1739): Add bounds for urllib3 and packaging dependencies.
 urllib3_extra_require = ["urllib3", "packaging"]
 
-rsa_extra_require = [
-    "rsa>=3.1.4,<5; python_version < '3.11'",
-    "rsa>=4.0,<5; python_version >= '3.11'",
-]
+rsa_extra_require = ["rsa>=4.0,<5"]
 
 # Unit test requirements.
 testing_extra_require = [
