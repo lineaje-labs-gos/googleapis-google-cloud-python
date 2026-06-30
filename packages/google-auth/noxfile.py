@@ -178,7 +178,9 @@ def unit(session, install_deprecated_extras):
         session.install("oauth2client")
 
         # Use the dedicated extras constraints file if it exists
-        extras_constraints = CURRENT_DIRECTORY / "testing" / f"constraints-extras-{session.python}.txt"
+        extras_constraints = (
+            CURRENT_DIRECTORY / "testing" / f"constraints-extras-{session.python}.txt"
+        )
         if extras_constraints.exists():
             constraints_path = str(extras_constraints)
         else:
