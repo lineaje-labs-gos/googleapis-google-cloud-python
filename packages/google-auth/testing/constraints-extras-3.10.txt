@@ -1,0 +1,11 @@
+# This constraints file is used to check that lower bounds
+# are correct in setup.py for all dependencies and optional extras on Python 3.10
+pyasn1-modules==0.2.1
+setuptools==40.3.0
+cryptography==41.0.5
+pyjwt==2.0
+pyopenssl==23.2.0
+pyu2f==0.1.5
+rsa==3.1.4
+aiohttp==3.8.0
+requests==2.20.0
