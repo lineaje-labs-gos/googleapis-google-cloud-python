@@ -45,12 +45,10 @@ reauth_extra_require = ["pyu2f>=0.1.5"]
 # TODO(https://github.com/googleapis/google-auth-library-python/issues/1738): Add bounds for pyopenssl dependency.
 enterprise_cert_extra_require = [
     "pyopenssl>=23.2.0",
-    "urllib3>=1.26.15",
 ]
 
 pyopenssl_extra_require = [
     "pyopenssl>=23.2.0",
-    "urllib3>=1.26.15",
 ]
 
 # TODO(https://github.com/googleapis/google-auth-library-python/issues/1739): Add bounds for urllib3 and packaging dependencies.
