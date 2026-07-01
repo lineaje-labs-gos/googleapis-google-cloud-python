@@ -1,7 +1,5 @@
-# This constraints file is used to check that lower bounds
-# are correct in setup.py
-# List *all* library dependencies and extras in this file.
-# Pin the version to the lower bound.
+# Lower-bound constraints for Python 3.10 core dependencies.
+# Used during CI unit tests to verify minimum supported package versions.
 pyasn1-modules==0.2.1
 setuptools==40.3.0
 cryptography==38.0.3

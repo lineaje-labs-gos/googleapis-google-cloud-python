@@ -1,5 +1,5 @@
-# This constraints file is used to check that lower bounds
-# are correct in setup.py for all dependencies and optional extras on Python 3.14
+# Lower-bound constraints for Python 3.14 extended/optional extras (pyopenssl, rsa, enterprise_cert).
+# Used during boundary Nox unit sessions (install_deprecated_extras=True) to test legacy/extra paths on 3.14.
 pyasn1-modules==0.2.1
 setuptools==40.3.0
 cryptography==41.0.5

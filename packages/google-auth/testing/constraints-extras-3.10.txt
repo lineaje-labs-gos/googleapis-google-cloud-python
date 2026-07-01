@@ -1,5 +1,6 @@
-# This constraints file is used to check that lower bounds
-# are correct in setup.py for all dependencies and optional extras on Python 3.10
+# Lower-bound constraints for Python 3.10 extended/optional extras (pyopenssl, rsa, enterprise_cert).
+# Used during boundary Nox unit sessions (install_deprecated_extras=True) to test legacy/extra paths on 3.10.
+# Note: cryptography==41.0.5 is required here because pyopenssl>=23.2.0 depends on cryptography>=41.0.5.
 pyasn1-modules==0.2.1
 setuptools==40.3.0
 cryptography==41.0.5

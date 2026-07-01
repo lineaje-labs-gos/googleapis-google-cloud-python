@@ -1,5 +1,5 @@
-# This constraints file is used to check that lower bounds
-# are correct in setup.py for all dependencies and regular extras on Python 3.11
+# Lower-bound constraints for Python 3.11 core dependencies.
+# Pins requests==2.30.0 and aiohttp==3.9.0 to maintain compatibility with urllib3 v2.
 pyasn1-modules==0.2.1
 setuptools==40.3.0
 cryptography==38.0.3

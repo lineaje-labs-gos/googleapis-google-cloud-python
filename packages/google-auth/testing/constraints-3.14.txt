@@ -1,5 +1,5 @@
-# This constraints file is used to check that lower bounds
-# are correct in setup.py for all dependencies and regular extras on Python 3.14
+# Lower-bound constraints for Python 3.14 core dependencies.
+# Pins cryptography==41.0.5 for CPython 3.14 C-extension compatibility, alongside requests==2.30.0 and aiohttp==3.9.0.
 pyasn1-modules==0.2.1
 setuptools==40.3.0
 cryptography==41.0.5
